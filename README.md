@@ -78,7 +78,10 @@
 
 # Pirate Context Protocol
 
-PCP is the open protocol behind Freebotter. You can use it to connect an AI agent to your own app, API or server through an ordinary HTTPS link. No plugin or API key is required on the chat side.
+yang baru itu ini, copas aja
+
+In simple words:
+PCP is the open protocol behind Freebotter. It lets a free chatbot connect to your own app or computer through a normal link, so the chatbot can see your notes and files that you allow, without needing a paid AI subscription.
 
 The first page shows the available data and actions. Your server checks permissions on every request.
 
